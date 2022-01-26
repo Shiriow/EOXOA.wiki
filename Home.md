@@ -446,7 +446,7 @@ Revive HP:
 
 
 
-New Skills:
+## New Skills:
 
 
 
@@ -726,7 +726,7 @@ Damage:
 
 
 
-New Skills:
+## New Skills:
 
 
 
@@ -1258,7 +1258,7 @@ Healing Power:
 
 
 
-New skills:
+## New skills:
 
 
 
@@ -1618,7 +1618,7 @@ x1.1 | x1.15 | x1.2
 
 
 
-New Skills:
+## New Skills:
 
 
 
@@ -2138,7 +2138,7 @@ Damage:
 
 
 
-New Skills:
+## New Skills:
 
 ### Ninpo: Scorpio
 
@@ -2520,7 +2520,7 @@ Refunds the costs instead of negating them
 
 
 
-New Skills: 
+## New Skills: 
 
 
 
@@ -2838,7 +2838,7 @@ From 4SP to 8SP
 
 
 
-New Skills:
+## New Skills:
 
 
 
@@ -3146,7 +3146,7 @@ x1.3 | x1.3 | x1.3 | x1.45 | x1.45 | x1.45 | x1.45 | x1.6
 
 
 
-New Skills:
+## New Skills:
 
 
 
