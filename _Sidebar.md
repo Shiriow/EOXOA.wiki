@@ -38,4 +38,3 @@
 
 [Equipment](https://github.com/Shiriow/EOXOA/wiki#Equipment)
 
-[Version Changes](https://github.com/Shiriow/EOXOA/wiki#Version-Changes)
