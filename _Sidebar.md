@@ -8,7 +8,7 @@
 
 [Ronin](https://github.com/Shiriow/EOXOA/wiki#Ronin)
 
-[War Magus](https://github.com/Shiriow/EOXOA/wiki#WarMagus)
+[War Magus](https://github.com/Shiriow/EOXOA/wiki#War-Magus)
 
 [Highlander](https://github.com/Shiriow/EOXOA/wiki#Highlander)
 
@@ -38,4 +38,4 @@
 
 [Equipment](https://github.com/Shiriow/EOXOA/wiki#Equipment)
 
-[Version Changes](https://github.com/Shiriow/EOXOA/wiki#VersionChanges)
+[Version Changes](https://github.com/Shiriow/EOXOA/wiki#Version-Changes)
