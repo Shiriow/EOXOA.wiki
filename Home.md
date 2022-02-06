@@ -43,15 +43,14 @@ Drag and drop into the “luma/titles/00040000001D4E00” folder in your SD card
 
 3: Place the romfs folder and rename your version’s .ips to code.ips
 
-
+<br/>
 
 Uninstall:
 
 Remove the added folders and files, don't forget to rest your party members
-
-
-
-
+<br/>
+<br/>
+<br/>
 
 
 
@@ -59,8 +58,8 @@ You can contact me on Discord: Shiri#7034, or find me in the r/EtrianOdyssey Dis
 
 
 
-
-
+<br/>
+<br/>
 All Overhauled classes have their level gates removed
 
 
