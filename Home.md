@@ -27,7 +27,7 @@ If you’re continuing from a vanilla playthrough then rest your party members
 
 
 
-Luma:
+### 3DS Luma:
 
 Drag and drop into the “luma/titles/00040000001D4E00” folder in your SD card and rename your version’s .ips to code.ips
 
@@ -35,7 +35,7 @@ Drag and drop into the “luma/titles/00040000001D4E00” folder in your SD card
 
 
 
-For Citra:
+### Citra:
 
 1: Download Citra Nightly/Canary https://github.com/citra-emu/citra-nightly/releases
 
