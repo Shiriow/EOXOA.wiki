@@ -14,15 +14,14 @@ https://shiriow.github.io/overhaul/eox/
 
 
 
-Latest Update: V0.18 - Ronin Overhaul v2    (25 January 22) 
 
 
 
-Starting with v0.15, TildeHat’s Class Addition mod is now included, alongside with his Mod Loader, keeping file sizes low
+Starting with v0.15, includes TildeHat’s Class Addition mod, alongside with his Mod Loader, which brings Buccaneer and Alchemist back, while also keeping file sizes low
 
 
 
-Install:
+# Install:
 
 If you’re continuing from a vanilla playthrough then rest your party members
 
@@ -70,7 +69,7 @@ All Overhauled classes have their level gates removed
 
 
 
-Bugs:
+### Bugs:
 
 
 
@@ -4018,13 +4017,12 @@ Now has a max level of 6
 
 
 
-Knives are now ranged
+### Knives are now ranged
 
 
 
-Fixed Aim and Target Goggles 
+### Fixed Aim and Target Goggles 
 
-Version Changes
 
 
 
