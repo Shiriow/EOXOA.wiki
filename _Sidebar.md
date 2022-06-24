@@ -20,6 +20,7 @@
 
 [Pugilist](https://github.com/Shiriow/EOXOA/wiki#Pugilist)
 
+[Harbinger](https://github.com/Shiriow/EOXOA/wiki#Harbinger)
 <details open>
 <summary>Non-overhauled classes</summary>
 
@@ -37,7 +38,6 @@
 
 * [Arcanist](https://github.com/Shiriow/EOXOA/wiki#Arcanist)
 
-* [Harbinger](https://github.com/Shiriow/EOXOA/wiki#Harbinger)
 </details>
 
 [Equipment](https://github.com/Shiriow/EOXOA/wiki#Equipment)
