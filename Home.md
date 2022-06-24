@@ -1762,6 +1762,11 @@ Now has a max level of 6
 
 Now has a max level of 8
 
+### Arms
+
+Now has a max level of 6
+
+Nerfed damage boost at max from 1.3x to 1.2x
 
 
 # Ninja
@@ -1809,20 +1814,6 @@ Removed Level Gate
 ### Insolence
 
 Swapped with Survivalists Force Boost
-
-
-
-
-
-### Auto-Mirage
-
-Chance:
-
-25% | 30% | 35% | 40% | 45% | 67%
-
-25% | 30% | 40% | 53% | 67% | 100%
-
-
 
 
 
