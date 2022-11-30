@@ -248,37 +248,6 @@ MaxHP%:
 
 # Medic
 
-While looking at the Nexus classes, I noticed an odd lack of buff skills, with Sovereign being the one with a large focus on them, and Highlander the next best “buff class”. So with that observation I decided to give Medic a few AoE buff skills, giving it more things to do other than healing, especially in the back row:
-
-
-
-Defender, increasing physical and bind defense; Immunize, increasing elemental and ailment defense; and lastly Indomitability, increasing attack. I would’ve prefered to make the last one a bit more unique but oh well.
-
-
-
-There's also the return of Taboo Rondo, named Aglaophotis, but hopefully not nearly as broken as it was before. Only affecting allies this time around and extending buffs/debuffs by 2 turns at max.
-
-
-
-Lastly for the buff branch there's Succor, healing buffed allies whenever they act. Though honestly I had wanted it to function like EO5’s Benevolence, healing buffed allies whenever they’re hit since it seemed to fit Medic better and isn't as similar as War Magus Artery, but it just so happens that the devs overwrote it for whatever reason. 
-
-
-
-One of my aims was to make sure Medic didn’t step too much into the War Magus shoes (like I intended with Succor) so the two debuff skills are gone, and instead Star Drop now functions like the original version in EO4: increasing damage taken to the target for one turn.
-
-
-
-Aside from that there's also another returning skill from EO4: Fierce Blow, dealing a good deal of damage while paralysing the user. There's actually an interesting synergy here with Antibodies since it's apparently possible to recover from ailments in the same turn the Medic is inflicted if it's learnt.
-
-
-
-Lastly if you want to run a more damage focused Medic while also helping out the team with healing then there’s both Mending Blow and Physick: a bash attack that heals the user’s row with a “First Aid” skill meaning Group Therapy and Deja Vu works with it, and a passive that increases healing done by the party.
-
-
-
-(Vital Hit is another obvious skill that could've been included but sadly the extra damage given to it when overhealing isn't functioning correctly)
-
-
 
 
 
@@ -431,47 +400,6 @@ Increases all healing done by your party.
 Removed skills: Scavenge, Healing, Party Heal, Star Drop, Medical Rod, Patrol, Elem Def Up, Heavy Strike, Staff Mastery
 
 # Survivalist
-
-
-
-For starters, their FBoost was swapped with Ninja’s, you can blame them for that. Similarly Trick Step was also lost as it synergises well with the FBoost.
-
-But on the other hand they gained other evasion related skills which will hopefully be as or more useful.
-
-
-
-Natures Cloak will be their main Evasion skill, it functions like a charge skill increasing their evasion until the end of the next turn on top of it activating at the start of battle, the downside being that it increases damage taken on the turn it's used, as it’s a pretty powerful effect otherwise. Chain Dance also deals damage, making it similar to EO5s Deft Thrust, now aptly named Chain Thrust. Since two of their evasion support skills are gone, two other were added: Serene Breeze, functioning like EO5’s Wind Curtain; and Blurred Veil, functioning like Divine Gust but in this case it only affects a row and physical attacks
-
-
-
-On top of all these skills, 3 on-dodge passives were also added, all from EO5 (noticing a pattern here?): Sylphid, counterattack; Mist Step, gain Force; and Ray of Light, gain Defence and Aggro stacks. While these skills function just like the EO5 versions, in the case of Sylphid Counter Boost has been merged into it, giving it a chance of multiple attacks .
-
-
-
-Their normal skills tree changed just a bit: both Flame Arrow and Power Shot felt a bit underwhelming so instead of buffing them, they were just merged; Multi Shot now hits 3 times at max, similar to the EO1 version; and Sagittarius Arrow now hits a random target and attacks the next turn instead of in 2 turns, mainly because the new Auto-Sagittarius skill which you can guess what it does.
-
-
-
-The rest of the skills were either kept as they are, removed, or nerfed: Scapegoat only got a slight SP nerf, while Swap Step being a pretty powerful skill was reverted into the EO2U version, now only having a chance of it working until it’s a level 8.
-
-
-
-Similarly to Ninja existing, Farmer also exists so Natural Instinct and Nature's Blessing were also removed.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -824,61 +752,61 @@ Sneak Attack, Speed Boost, Nature's Bounty, Trick Step, Sorting, Power Shot, Pat
 
 
 
-Peerless
+### Peerless
 
 For 3 turns, stance duration will not decrease, and stances cannot be removed.
 
 
 
-Upper Stance
+### Upper Stance
 
 When Upper Stance is active, damage is increased but various other stats are decreased.
 
 
 
-Air Blade
+### Air Blade
 
 Deals ranged cut damage to one target. Assumes Upper Stance at the end of the turn.
 
 
 
-Ripper Blast
+### Ripper Blast
 
 Deals melee cut damage to one target, with splash damage to the adjacent enemies. Assumes Upper Stance at the end of the turn.
 
 
 
-Dying Lotus
+### Dying Lotus
 
 Deals melee cut damage to one target. Assume Upper Stance 2 turns later.
 
 
 
-Clear Stance
+### Clear Stance
 
 Increases defense and accuracy when Clear Stance is active. At max, Clear Stance has a chance to automatically activate at the start of a battle.
 
 
 
-Arm Strike
+### Arm Strike
 
 Deals melee stab damage to one target. Attempts to inflict arm bind. Assumes Clear Stance after use.
 
 
 
-Bloody Blade
+### Bloody Blade
 
 Deals melee cut damage to one target and increases the user's row attack for a set number of turns. Assumes Clear Stance after use.
 
 
 
-Flowing Path
+### Flowing Path
 
 Deals melee cut damage to one target. Restores HP to the user based on the amount of damage dealt.Assumes Clear Stance after use.
 
 
 
-Soaring Tempest
+### Soaring Tempest
 
 Requires Upper Stance. Deals melee cut damage to one target and when a party member on the user's row is attacked, counterattack with melee damage. Assumes Clear Stance for 3 turns after use.
 
@@ -888,85 +816,85 @@ Requires Upper Stance. Deals melee cut damage to one target and when a party mem
 
 
 
-Mirror Moon
+### Mirror Moon
 
 Requires Clear Stance. On this turn, when the user is attacked with physical damage, there is a chance they will nullify the damage and counterattack the source. Assumes Upper Stance for 3 turns after use.
 
 
 
-Moon Shadow
+### Moon Shadow
 
 Requires any stance. Deals melee cut+almighty damage to one target.
 
 
 
-Spirit Breath
+### Spirit Breath
 
 Requires any stance. Deals melee cut damage to one target. Restores HP to the user and allies adjacent to the user.
 
 
 
-Helm Splitter
+### Helm Splitter
 
 Requires any stance. Deals melee cut damage to one target. Low accuracy. Reduces stance duration by 2 after use.
 
 
 
-Flame Grater
+### Flame Grater
 
 Requires any stance. Deals melee cut+fire damage to one row and reduces their Ailment and Bind Resistance for a set number of turns. Reduces stance duration by 2 after use.
 
 
 
-Lightning Stab
+### Lightning Stab
 
 Requires any stance. Deals melee stab+volt damage to one target and reduces the target's attack for that turn. Reduces stance duration by 2 after use.
 
 
 
-Frigid Slash
+### Frigid Slash
 
 Requires any stance. Deals melee cut+ice damage to one target. Attempts to inflict sleep. Reduces stance duration by 2 after use.
 
 
 
-Swallow Strike
+### Swallow Strike
 
 Requires any stance. Deals multiple instances of melee cut damage to one target. Removes stance after use.
 
 
 
-Petal Scatter
+### Petal Scatter
 
 Requires any stance. Deals ranged cut damage to all targets. Deals less damage based on the number of targets. Removes stance after use.
 
 
 
-Earth Breaker
+### Earth Breaker
 
 Requires any stance. Deals melee cut attack to one target with splash damage and a chance of stunning. Removes stance after use.
 
 
 
-Blunting Stab
+### Blunting Stab
 
 Requires any stance. Deals melee stab damage to one target. Attempts to inflict petrify. Removes stance after use.
 
 
 
-Rising Spirit
+### Rising Spirit
 
 Requires Lv 4 Upper and Clear Stance. At the end of the turn, if a stance is active, restore TP to the user.
 
 
 
-Duel
+### Duel
 
 Increases damage when attacking enemies that the user attacked last turn.
 
 
 
-Blade Grasp
+### Blade Grasp
 
 Provides a chance to nullify physical attacks against the user's row.
 
@@ -1388,7 +1316,7 @@ Curse Cut         -> Maledict Bristle
 
 
 
-Vorpal Thrust        (Long Thrust)
+### Vorpal Thrust        (Long Thrust)
 
 Decreased MaxLv to 6. Restores HP to the user based on the amount of damage dealt.
 
@@ -1400,7 +1328,7 @@ Decreased MaxLv to 6. Restores HP to the user based on the amount of damage deal
 
      
 
-Turning Tide
+### Turning Tide
 
 Increased MaxLv to 8. No longer heals Static HP.
 
@@ -1414,7 +1342,7 @@ MaxHP% Heal:
 
 
 
-Black Sabbath
+### Black Sabbath
 
 Decreased MaxLv to 6.
 
@@ -1422,7 +1350,7 @@ Decreased MaxLv to 6.
 
       
 
-Draining Thrust
+### Draining Thrust
 
 Increased MaxLv to 8.     
 
@@ -1430,7 +1358,7 @@ Increased MaxLv to 8.
 
 
 
-Delayed Charge
+### Delayed Charge
 
 Decreased MaxLv to 8 and the number of turns to wait by 1 for each level ( 2 | 3 | 4 to 1 | 2 | 3 )
 
@@ -1444,7 +1372,7 @@ Damage:
 
 
 
-Cross Charge
+### Cross Charge
 
 Increased MaxLv to 8. Damage bonus from Delayed Charge decreased from 2.5x to 2x
 
@@ -1464,7 +1392,7 @@ Increased MaxLv to 8. Damage bonus from Delayed Charge decreased from 2.5x to 2x
 
 
 
-Legion Burst
+### Legion Burst
 
 Ranged. The HP recoil now happens at the start of the turn, and the damage at the end.
 
@@ -1482,7 +1410,7 @@ Damage:
 
 
 
-Legion Charge  
+### Legion Charge  
 
 Ranged. The HP recoil now happens at the start of the turn, and the damage at the end.
 
@@ -1500,7 +1428,7 @@ Damage:
 
       
 
-Allied Bonds
+### Allied Bonds
 
 Increased MaxLv to 6.
 
@@ -1508,7 +1436,7 @@ Increased MaxLv to 6.
 
 
 
-Spirit Shield
+### Spirit Shield
 
 Increased MaxLv to 6. Now also increases maximum HP, and has a 5 turn duration at max.
 
@@ -1520,7 +1448,7 @@ MaxHP:
 
 
 
-Bloody Offense
+### Bloody Offense
 
 Increased MaxLv to 10. No longer recoils HP per turn, instead all allies will lose HP on cast and take increased damage while the buff is applied.
 
@@ -1544,7 +1472,7 @@ x1.1 | x1.15 | x1.2
 
 
 
-Nascent Flash
+### Nascent Flash
 
 Deals melee stab damage to one target. If it kills, heal the whole party.
 
@@ -1552,7 +1480,7 @@ Deals melee stab damage to one target. If it kills, heal the whole party.
 
 
 
-Life Surge
+### Life Surge
 
 If the user is in the front row and at full HP, their TP is restored at the end of the turn.
 
@@ -1560,7 +1488,7 @@ If the user is in the front row and at full HP, their TP is restored at the end 
 
        
 
-Thousand Spears  
+### Thousand Spears  
 
 Deals multiple instances of melee stab damage to an enemy's row. Damage decreases the higher the user's current HP is.
 
@@ -1568,7 +1496,7 @@ Deals multiple instances of melee stab damage to an enemy's row. Damage decrease
 
 
 
-Force Offering
+### Force Offering
 
 Consumes the user's HP to pause the duration of their Force Boost this turn and boost their attack until the end of the next turn. Only usable once per Force Boost.
 
@@ -1576,7 +1504,7 @@ Consumes the user's HP to pause the duration of their Force Boost this turn and 
 
 
 
-Fighting Spirit
+### Fighting Spirit
 
 If the user lost HP on the previous turn, increases their attack this turn.
 
@@ -1584,7 +1512,7 @@ If the user lost HP on the previous turn, increases their attack this turn.
 
  
 
-Jaws of Death
+### Jaws of Death
 
 When cast, the user will endure fatal damage once and take additional damage. If the user endured a fatal hit through Jaws of Death, their damage on the next turn is increased depending on the damage endured.
 
@@ -1592,7 +1520,7 @@ When cast, the user will endure fatal damage once and take additional damage. If
 
 
 
-Misery Tear
+### Misery Tear
 
 Deals melee stab damage to one enemy. Deals more damage the less HP the entire party has. Both the party's current average percentage of HP remaining as well as the raw amount of HP missing are taken into account by this.
 
@@ -1770,41 +1698,6 @@ Nerfed damage boost at max from 1.3x to 1.2x
 
 
 # Ninja
-
-Similarly to Survivalist, Ninja has received quite a few more evasion related skills and two other skills which hopefully will make Ninpo Mirage more useful.
-
-
-
-In Ninpo Mirage’s case, Ninja now has Corpse Explosion as a way to get rid of the mirage in case it’s not needed (or just using it as ammo) while dealing quite a bit of damage. Shadewalker is also added, which functions just like EO5s Lure but in this case it's targetable, which with the Mirages naturally high evasion and aggro should make it easier to use, especially since Phantom Knives and the new Force Boost are also available, further increasing their evasion.
-
-
-
-Ninpo Smoke has been buffed with more evasion and also increased aggro, but now decreases the users Max HP instead of just taking some HP on cast, giving it a higher risk reward. While the evasion boost might not be enough to evade everything, Phantom Knives should help in that case. The one problem is the fact that both these skills are only 3 turns, but that's where Shadowstrike comes in: every time you dodge an attack, there's a chance of casting Phantom Knives, freeing up turns
-
-
-
-The rest of the skills are just things I thought would fit well with the class, I noticed that most ailments Ninja had disabled evasion, so I gave them Falling Bloom: a strong attack with no accuracy; there's also Quietus which was added to replace Beheading, which functions like EO4s Assassinate: Higher instant death chance on ailled enemies.
-
-
-
-Speaking of ailments, most of those skills were changed in some way, mostly nerfed:
-
-Ninpo Daggers no longer exists, which was completely broken in random encounters, and instead Ninpo Caltrops, now renamed to Ninpo Needles, inflicts Sleep. Ninpo Scorpio was added so that Poison is still available outside of their FBoost and Ninpo Panic is no longer AoE, and instead a line-piercing single target skill. 
-
-
-
-I also wanted Clones to be used more often in randoms so Auto-Clone was added, although I’m still a bit mixed on how it was implemented. For now it requires quite a few SP to max it out but I might reduce the big SP investment and instead make it not 100% at max.
-
-
-
-Another thing I wanted to do was making a non Clone Ninja not feel like a waste, sadly making their FBoost more useful for the party was the best I could do since the only disadvantage of Clones was the lack of Force while they have one active
-
-
-
-(Just a small note, Corpse Explosion and Shadewalker were both supposed to only be targetable to the Mirages, since I didn't manage to make them that way it's just normal targeting, hopefully it won't be that bad)
-
-
-
 
 
 Removed Level Gate
@@ -2230,41 +2123,6 @@ Concealment, Bone Crusher, Smoke Powder, Status Atk Up, Beheading, Self Destruct
 
 
 # Zodiac
-
-Quite a few things have been changed, the two charges are now gone and instead Zodiac now uses the Binaries to have their other skills hit weaknesses with the inclusion of the Reserve Magic effect from EO5.
-
-
-
-Free Energy now refunds TP used instead of just negating the cost, this was also a problem with Elemancer in EO5 and I’m not really sure why they did the same mistake here. Now Free Energy can be used with Ether Boon, and the new Aether Leak (which is really just Mana Leak) while also giving Zodiac a chance to restore TP while in Force Boost or by hitting weaknesses with Celestial Return.
-
-
-
-I wasn’t a big fan of how Etheric Gleam felt like an outright worse version of Attack Order (and another buff coming later for Medic) and initially I just gave it a higher attack boost (145% instead of 135%) but resolved giving it a Elemental Defense boost since it fit well with Anti-Ether and the Prophecies.
-
-
-
-Speaking of Anti-Ether, that's another passive that got a big buff, in the vanilla game it was a 10% chance of negating an elemental attack which makes it feel like a rather pointless passive to have (similarly to the other two incarnations), so I ended up buffing it to 33% while also increasing its Max SP a bit to hopefully make it more worthwhile.
-
-
-
-If you’ve played FFXIV then you can see where I got the idea for Astral Fire from, even the name fit the class so well it was kept. It's a stance system similar to the Ronin’s where it increases all damage done and is required to use Umbral Ice and Solstice Volt, one of which will deal some damage and restore TP, while the other will deal a great amount of damage. After using one of the two, the stance is removed.
-
-
-
-Refraction Nova works just like EO5’s Altar: after casting it, each time the target gets hit by their weakness the skill’s damage is increased. I thought it would fit well with the class since Meteor will be used often and Zodiac has a few skills related to hitting weaknesses. 
-
-
-
-The Prophecies were merged to make space for other skills, but honestly I didn’t realise until later that I could’ve just added new skills anyway. The fact that it affects all elements shouldn’t matter much since enemies only ever use one element exclusively aside from the superboss.
-
-
-
-Aspected Veil works similarly to the Veil skills from 7th Dragon, except in this case it’s the ally that counters and they also receive an imbue of all 3 elements.
-
-
-
-Also, you might’ve noticed that I renamed pretty much all the skills, the amount of them with “Ether” was staggering, so I (and other people) did my best coming up with space themed names. 
-
 
 
 Removed level gates, all attack skills and Prophecy require a Staff
@@ -2891,33 +2749,6 @@ Affects all damage, no longer increases damage taken
 
 # Nightseeker
 
-Big changes for the Throws, rather than being generic ailment skills, now each do something different. Curse was the only one that was kept generic and Sleep now also recovers Force to the user if their target is still asleep at the end of the turn.
-
-
-
-The three other ailments now deal very small damage (kept for the 2xSTR+LUC formula so I didn't need much rebalancing) but instead will follow up one ally elemental damage, with extra effects; Blind, Paralysis, and Poison will follow Fire, Volt, and Ice with the extra effects being Accuracy debuff, apply Shadow Cloak on the user, and extend Poison duration respectively.
-
-
-
-With these changes, plus two other passives (End of turn damage on who got hit by these skills, or an extra attack if they were killed by them) it's now possible to make a ranged Nightseeker, though naturally it won't be as strong as the other options.
-
-
-
-Proficiency and Follow Trace are pretty important core skills but I decided to remove them here, instead making the class have a larger focus on Foul Mastery, doubling their damage with three inflictions.
-
-
-
-Shadow Bite and Swift Edge were also changed, Shadow Bite was changed into a not as powerful Soul Liberator, but with the added bonus of casting Spread Throw after use. Swift Edge had its damage nerfed heavily but now also increases Shadow Bite’s damage for the next turn.
-
-
-
-Sadly there wasn't much I could do with the Shadow Cloak tree, but I did buff Biding Slice’s and Backstab’s damage since it requires quite a bit of SP to get to Foul Mastery plus they already have their normal requirements to worry about.
-
-
-
-Might be a minor thing but I also changed the theme of the class a bit, giving a Shadow Magic flair to it which was where I got the ideas for the Throws from, with the daggers being infused with it for extra effects.
-
-
 
 (Note: Knives were changed to ranged because of a weird bug with the Umbral skills, if you’re using a backrow NS you should be using Knives all the time, otherwise the follow ups won't happen to backrow enemies)
 
@@ -3194,38 +3025,6 @@ Increases debuff power by +5% on enemies inflicted by ailments or binds
 # Imperial
 
 
-
-Some odd changes for Imperial, I was struggling a bit to come up with ideas for this class when I heard someone trying out an Imperial tank (with just two skills) so I thought why not flesh out that idea? In a way it would be similar to Cannon Dragoon from the last game.
-
-
-
-First things first, Sharp and Cool Edge are gone. Instead all Starter and Combo skills reduce Overheat time by a certain amount. On top of that Combo skills can also combo into each other.
-
-
-
-Drives also have one more added mechanic: each time you use TP before casting them, the Drives TP cost will be reduced by that amount. This can be stacked until it reaches 1 TP. You’ll also be unable to use a Drive if your current TP is less than the initial cost of the skill (this is actually a bug but lets pretend it's for balance reasons). 
-
-
-
-Now onto the new tank stuff, Bulwark Drive is the main Drive for the Tank Imperial, reducing all damage to the party until it is cast, similarly to the Hero Shield skills. For the Starter skills we have Rough Divide, mitigating some damage while having a chance of counter attacking, and the old Rear Guard while also reducing Overheat by 2 turns.
-
-
-
-For the Final skills we have Keen Flurry, having a chance of negating physical attacks to the users row; and Sentinel Shell, functioning just like Sentinel Guard: reduces some damage to the whole party and sets their defensive stats to the caster.
-
-Lastly there's Amped Discharge: a stackable Drive damage passive each time Guard skills activate.
-
-
-
-On the other hand Damage Imperial has only received one active and a couple passives; Accel Drive is gone, making the elemental Drives their main skills while also receiving Blade Recoil, functioning just like the EO2U version.
-
-For the passives they have gotten back Wide Effect from EO4: giving single target skills a chance to hit nearby enemies, and Finisher, replacing Absorber which recovers some TP whenever the user kills an enemy instead of hitting a weakness; fitting Imperial better as the “overkiller class”.
-
-
-
-
-
-(I actually have even more changes coming for Imperial, which will change how it plays even more, sadly I got these ideas right when this version was nearly complete so if I tried to implement them it would just delay this update even further than it already has.) 
 
 ### Trip Edge
 
@@ -3506,59 +3305,6 @@ Removed skills: Assault Drive, Accel Drive, Sharp Edge, Cool Edge, HP Up, Absorb
 
 
 # Pugilist
-
-They really screwed over Pugilist this time huh? They went from having one of the best weapons to the worst; hopefully these changes will be enough for it to be able to deal actual damage.
-
-
-
-Anyway, while I was wondering which class I could give a critical hit gimmick since I removed that from Ronin, I noticed that the devs never really did much with that, other than Sniper at least. Masurao did have critical hits but that was a single passive and nothing else to complement.
-
-
-
-It fits well since Sniper is also a bind class; Sniper Mastery functions similarly to Raging Billows, and it’s the only unique crit skill which is the main reason I went with this idea.
-
-
-
-If you’re wondering why I took away one of Pugilist's best skills, Raging Billows, it’s so that Vajra Form could exist, if it was kept as it is then both of them could be stacked, which is not my intention on how the overhaul would be played. 
-
-This way a more bind focused Pug can maximize their damage without wasting a turn setting up, and if you’re using a non bind build or the enemy is resistant to binds you can use Vajra Form and not lose out most of your damage.
-
-
-
-A few other skills gained some other extra effect: Breather can now target an ally (with the charge effect still being user only), Fault Blocker also increases infliction recovery and Thunder Fist attempts to paralyse all enemies after killing its target.
-
-
-
-Peerless Demon was moved from Shogun, into a class where it actually makes sense: that has more than one 2+ hit skills (what were they thinking??); and the rest of the new skills complement that passive.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
