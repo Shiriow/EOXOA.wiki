@@ -442,13 +442,13 @@ Deals ranged stab damage to one row. For 3 turns, reduces the accuracy of one ro
 Deals ranged stab damage to one target. Always hits. Can only be used if the user evaded an attack on the previous turn. 
 
 ### Galeforce
-When an attack is evaded, the user has a chance to cast Phantom Knives.
+When an attack is evaded, the user has a chance to cast Phantom Trick.
 
 ### Blind Arrow
 Deals ranged stab damage to one target. Attempts to inflict blind.
 
 ### Fey Phantasm
-Creates a decoy of the user in an empty slot. The decoy has added evasion and chance to be targeted.   Has a chance of being used at the start of battle after level 6.
+Creates a decoy of the user in an empty slot. The decoy has added evasion and chance to be targeted. Has a chance of being used at the start of battle after level 6.
 
 ### Illusory Wave
 This turn, the selected row has a high chance of evading physical attacks. Each time they evade an attack, the evasion boost is reduced.
