@@ -1441,7 +1441,7 @@ Nerfed damage boost at max from 1.3x to 1.2x
 For 3 turns, increases the user's evasion and chance of being targeted.
 
 ### Ninpo: Clone 
-Consumes half of the user's TP to create a clone in an empty slot.
+Consumes half of the user's TP to create a clone in an empty slot. Doesn't break Force Gauge.
 
 ### Shadow Bind
 Deals melee cut damage to one target. Attempts to inflict leg bind.
