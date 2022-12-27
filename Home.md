@@ -404,349 +404,85 @@ Removed skills: Scavenge, Healing, Party Heal, Star Drop, Medical Rod, Patrol, E
 
 
 
-Removed level gates
-
-
 
 ### Illusion Step
+For 3 turns, increases all party members' action speed and evasion.
 
-Swapped with Ninjas Force Boost
+### Mirage Arrow
+Deals ranged stab damage to one target. Decreases their accuracy and make them act last for 3 turns.
 
+### Flame Arrow
+Deals ranged stab+fire damage to one target, with line-piercing effects.
 
+### Multi-Shot
+Deals 2 instances of ranged stab damage to one enemy.
 
-
-
-### Flame Shot
-
-Now pierces lines
-
-
-
-
-
-### Chain Dance
-
-Now Chain Thrust, same stats as Chain Dance while also dealing damage
-
-4 TP | 8 TP | 14 TP
-
-Damage:
-
-150% | 158% | 166% | 186% | 194% | 202% | 210% | 240%
-
-
-
-
-
-### Multi Shot
-
-Increased number of hits to 3 at max, reduced level to 8
-
-8 TP | 13 TP | 20 TP
-
-7 TP | 12 TP | 22 TP
-
-Damage:
-
-150% | 155% | 160% | 190% | 195% | 200% | 210% | 210%
-
-
-
-
-
-### Scapegoat
-
-Increased skill level to 8
-
-TP:
-
-7 | 7 | 7 | 12 | 12 | 12 | 12 | 18
-
-Redirects:
-
-1 | 1 | 1 | 2 | 2 | 2 | 2 | 3
-
-Damage Taken:
-
-95% | 93% | 91% | 87% | 85% | 83% | 81% | 75%
-
-
-
-
-
-
+### Drop Shot
+Deals ranged stab damage to one target. Damage increases if the target is in the back row.
 
 ### Finishing Arrow
+When the user attacks a target whose HP is below a set threshold, the user follows up with their weapon. Does not activate for links, chases or counterattacks.
 
-Increased damage
-
-Damage:
-
-  70% |   73% |   76% |   79% |   82% |   85% |   88% | 100%
-
-100% | 104% | 108% | 119% | 123% | 127% | 131% | 150%
-
-
-
-
-
-### Swap Step
-
-Increased skill level to 8
-
-TP:
-
-14 | 14 | 14 | 16 | 16 | 16 | 16 | 20
-
-Chance:
-
-50% | 55% | 60% | 65% | 70% | 75% | 80% | 100%
-
-
-
-
+### Saboteur
+After the user attacks this turn, all further attacks against enemies attacked by the user will have increased damage and accuracy.
 
 ### Sagittarius Shot
+In 2 turns, ranged stab damage is dealt to a random target. Attempts to inflict stun. Ineffective if the user dies before the skill activates.
 
-Reduced TP costs, Reduced skill level to 8, Targets a random enemy, Only 1 turn wait
-
-15 TP | 20 TP | 27 TP 
-
-14 TP | 18 TP | 23 TP
-
-
-
-
-
-### Efficiency
-
-Increased Max SP to 6
-
-5 TP | 5 TP | 5 TP | 10 TP
-
-5 TP | 5 TP | 8 TP |   8 TP | 8 TP | 14 TP
-
-Restore:
-
-x1.05 | x1.15 | x1.25 | x2
-
-x1.05 | x1.15 | x1.35 | x1.45 | x1.55 | x2.5
-
-
-
-
-
-### Disabling Shot
-
-Decreased Max Sp to 6
-
-Infliction Chance:
-
-  7% |   9% | 11% | 13% | 15% | 17% | 19% | 25%
-
-12% | 14% | 16% | 18% | 20% | 25%
-
-
-
-### Hazy Shot
-
-Increased Max SP and TP, Decreased Damage
-
-10 TP | 10 TP | 15 TP | 15 TP | 15 TP | 21 TP
-
-14 TP | 14 TP | 14 TP | 18 TP | 18 TP | 18 TP | 18 TP | 23 TP
-
-Damage:
-
-600% | 660% | 720% | 780% | 840% | 1200%
-
-520% | 540% | 560% | 680% | 700% | 720% | 740% | 900%
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## New Skills:
-
-
-
-### Mist Step
-
-Recovers Force once per turn when dodging
-
-1 | 2 | 3 | 4 | 5 | 6
-
-
-
-
-
-### Sylphid
-
-Enables counter attacks when dodging; has a chance of hitting multiple times
-
-75% Damage at all levels
-
-Chance:
-
-22% | 26% | 30% | 34% | 38% | 42% | 46% | 50%
-
-Max Attacks:
-
-2 | 2 | 2 | 3 | 3 | 3 | 3 | 4
-
-
-
-
-
-### Ray of Light
-
-Increases Aggro and Defense whenever the user dodges, resets when they are hit
-
-Aggro:
-
-3% | 3% | 4% | 4% | 4% | 5%
-
-Defense:
-
-+4% | +4% | +5% | +6% | +7% | +8%
-
-Stacks:
-
-1 | 2 | 3 | 4 | 5 | 6
-
-Max Aggro:
-
-3% | 6% | 12% | 16% | 20% | 30%
-
-Max Defense:
-
-+4% | +8% | +15% | +24% | +35% | +48%
-
-
-
-
-
-### Natures Cloak
-
-Increases evasion until the end of the next turn. At the start of battle, automatically puts the user in the Nature's Cloak state.
-
-4 TP | 8 TP | 14 TP
-
-Evasion:
-
-+5% | +7% | +10% | +19% | +21% | +23% | +25% | +35%
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-### Serene Breeze
-
-Replaced by Wind Curtain; Places a buff on an ally that allows them to dodge the next incoming physical attack. When an attack is dodged, the buff is removed.
-
-6TP | 6TP | 22TP | 18TP | 14TP | 19 TP
-
-Speed:
-
-60% | 80% | 40% | 45% | 50% | 90%
-
-Duration:
-
-3 | 3 | 2 | 2 | 2 | 3
-
-Range:
-
-Single | Single | Row | Row | Row | Row
-
-
-
-
-
-### Blurred Veil
-
-This turn, the selected row has a high chance of evading physical attacks. Each time they evade an attack, the evasion boost is reduced.
-
-10 TP | 14 TP | 20 TP
-
-Speed:
-
-500%
-
-Evasion:
-
-+50% | +54% | +58% | +70% | +74% | +76% | +80% | +105%
-
-Evasion Per Dodge:
-
--25% | -25% | -25% | -30% | -30% | -30% | -30% | -35%
-
-
-
-
-
-### Auto Sagittarius
-
+### Downdraft
 If Sagittarius Shot is learned, there is a chance to automatically cast it at the start of battle. Cannot activate if another ally activated it first.
 
-Chance:
+### Chain Dance
+This turn, the user has an increased chance of evading attacks, being targetted, and takes 2x damage. Each time they evade an attack, the boosts are reduced.
 
-20% | 26% | 32% | 38% | 44% | 67%
+### Phantom Trick
+Deals ranged stab damage to one row. For 3 turns, reduces the accuracy of one row of enemies.
 
+### Hazy Shot
+Deals ranged stab damage to one target. Always hits. Can only be used if the user evaded an attack on the previous turn. 
 
+### Galeforce
+When an attack is evaded, the user has a chance to cast Phantom Knives.
 
+### Blind Arrow
+Deals ranged stab damage to one target. Attempts to inflict blind.
 
+### Fey Phantasm
+Creates a decoy of the user in an empty slot. The decoy has added evasion and chance to be targeted.   Has a chance of being used at the start of battle after level 6.
 
+### Illusory Wave
+This turn, the selected row has a high chance of evading physical attacks. Each time they evade an attack, the evasion boost is reduced.
 
+### Nature's Cloak
+Places a buff on an ally that allows them to dodge the next incoming physical attack. When an attack is dodged, the buff is removed.
 
+### Shadewalker
+This turn, every time the selected ally/mirage dodges an attack, members in the same row will individually counter with an attack using their equipped weapon.
 
+### Resuscitate
+Restores HP to one ally. Can only be used in the field. Higher levels allow this skill to revive the target as well.
 
+### Efficiency
+For 5 turns, increases the HP restored by Medicas, extends their range to one row, and increases evasion.
 
+### Blinding Blossom 
+At the end of the turn, if the user's HP is full, restores HP to all party members. Only one instance of this skill can activate per turn.
 
+### Risk Perception
+There is a set chance that blindsides will be negated.
 
+### Stalker
+For a set number of steps, reduces encounter rate.
 
+### Scapegoat
+Selected ally will cover all party members a set number of times this turn. Ineffective if that ally has leg bind.
 
+### Swap Step
+Selected ally has a chance to act first this turn.
 
+### Take
+Occasionally gains more items when using Take points.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-Skilltree
-
-
-
-Removed:
-
-Sneak Attack, Speed Boost, Nature's Bounty, Trick Step, Sorting, Power Shot, Patrol
 
 # Ronin
 
@@ -1700,422 +1436,84 @@ Nerfed damage boost at max from 1.3x to 1.2x
 # Ninja
 
 
-Removed Level Gate
-
-
 
 ### Insolence
+For 3 turns, increases the user's evasion and chance of being targeted.
 
-Swapped with Survivalists Force Boost
+### Ninpo: Clone 
+Consumes half of the user's TP to create a clone in an empty slot.
 
-
-
-### Ninpo Mirage
-
-Increased evasion
-
-Decoy Evasion:
-
-  +1% |   +4% |   +7% | +10% | +13% | +25%
-
-+25% | +29% | +33% | +37% | +41% | +50%
-
-
-
-
-
-### Ninpo: Caltrops
-
-Renamed to Ninpo: Needles, inflicts sleep instead of poison
-
-Can counter from all elements
-
-Increased from 35% to 100% damage
-
-Chance:
-
-30% | 35% | 40% | 45% | 50% | 60%
-
-
-
-### Ninpo: Clone
-
-5 TP | 10 TP | 30 TP
-
-Splits HP and TP by 50% at max
-
-
-
-
-
-### Fox Drop
-
-Increased TP costs
-
-  7 TP | 11 TP | 16 TP
-
-13 TP | 16 TP | 20 TP
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-### Drawing Slice
-
-No longer increases damage by number of clones, reduced speed to 10%
-
-TP:
-
-18 | 18 | 18 | 24 | 24 | 24 | 24 | 30
-
-Speed:
-
-10%
-
-Minimum Hits:
-
-4 | 4 | 4 | 4 | 4 | 4 | 4 | 5
-
-Maximum Hits:
-
-5 | 5 | 5 | 6 | 6 | 6 | 6 | 7
-
-Damage:
-
-  60% |   63% |   66% |   66% |   69% |   72% |   75% |  75%
-
-120% | 126% | 132% | 132% | 138% | 144% | 150% | 150%
-
-
-
-
-
-
-
-### Acrobatics
-
-Increased skill level to 6, Ignores melee requirements at level 4
-
-Static Restore:
-
-1 | 2 | 3 | 4 | 5 | 6 
-
-Percent Restore:
-
-0% | 0% | 1% | 1% | 1% | 2%
-
-
-
-
-
-### Ninpo: Smoke
-
-Increased Dodge and now also increases aggro, but reduces Max HP instead 
-
-TP:
-
-5 | 5 | 5 | 13 | 13 | 13 | 13 | 21
-
-HP Cost:
-
-10% | 10% | 10% | 30% | 30% | 30% | 30% | 50%
-
-Evasion:
-
-+20.8% | +21.6% | +22.4% | +27.8% | +28.6% | +29.4% | +30.2% | +55%
-
-Aggro:
-
-+25% | +30% | +35% | +40% | +45% | +50% | +55% | +70%
-
-
-
-
-
-### Ninpo: Shock
-
-Now line-piercing single target, reduced TP costs, and increased skill level to 8
-
-13 TP | 16 TP | 20 TP
-
-  7 TP | 11 TP | 16 TP
-
-
-
-
-
-
-
-
-
-### Schadenfreude
-
-Reduced Max SP and TP
-
-TP
-
-9 | 9 | 14 | 14 | 14 | 19
-
-Damage:
-
-230% | 240% | 285% | 295% | 305% | 360%
-
-Force Restore:
-
-+11% | +12% | +15% | +16% | +17% | +25%
-
-
+### Shadow Bind
+Deals melee cut damage to one target. Attempts to inflict leg bind.
 
 ### Hawk Strike
-
-Rebalanced to be used at early levels
-
-TP:
-
-6 | 6 | 6 | 12 | 12 | 12 | 12 | 20
-
-Damage:
-
-100% | 105% | 110% | 110% | 120% | 130% | 140% | 150%
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## New Skills:
+Deals multiple instances of melee cut damage to random targets.
 
 ### Ninpo: Scorpio
-
 Deals 3 instances of ranged stab damage to random targets. Attempts to inflict poison.
 
-TP:
+### Ninpo: Mirror
+Attempts to inflict the ailments and binds present on one enemy to all enemies.
 
-5 | 5 | 5 | 11 | 11 | 11 | 11 | 18
+### Ninpo: Shock
+Attempts to inflict panic on one enemy.
 
-Damage:
-
-60% | 65% | 70% | 95% | 100% | 105% | 110% | 150%
-
-Infliction Chance:
-
-25% | 25% | 25% | 35% | 35% | 35% | 35% | 45%
-
-Base Poison Damage:
-
-25 | 30 | 35 | 45 | 50 | 55 | 60 | 90
-
-
-
-
+### Ninpo: Needles
+This turn, when the selected row is attacked, counterattack with ranged stab damage and attempt to inflict sleep.
 
 ### Quietus
-
 Deals melee cut damage to one target with a chance to instantly kill it. Chance is increased if the enemy has an ailment.
 
-TP: 
+### Fox Drop
+Deals melee cut damage to one target. Attempts to inflict petrify. 
 
-11 | 11 | 16 | 16 | 16 | 21
-
-Speed: 
-
-20% | 20% | 20% | 20% | 20% | 20%
-
-Damage: 
-
-210% | 220% | 260% | 270% | 280% | 340%
-
-Without Ailment: 
-
-20% | 20% | 25% | 25% | 25% | 30%
-
-With Ailment: 
-
-35% | 35% | 47% | 47% | 47% | 60%
-
-
-
-
-
-### Phantom Knives
-
-Deals melee cut damage to one row. For 3 turns, reduces the accuracy of one row of enemies.
-
-6 TP | 11 TP | 17 TP
-
-Damage:
-
-90% | 100% | 110% | 130% | 140% | 150% | 160% | 200%
-
-Accuracy:
-
--9.5% | -11% | -12.5% | -14% | -15.5% | -17% | -18.5% | -20%
-
-
-
-
-
-### Corpse Explosion
-
-Instantly kill an ally/mirage. Deals ranged fire damage to all enemies.
-
-TP: 7 | 7 | 15 | 15 | 15 | 24
-
-Speed: 40%
-
-Damage:
-
-300% | 350% | 500% | 550% | 600% | 800%
-
-### Lure
-
-This turn, every time the users target dodges an attack, members in the same row will individually counter with an attack using their equipped weapon
-
-12 TP | 17 TP | 24 TP
-
-Ally Damage:
-
-100% | 110% | 120% | 140% | 150% | 160% | 170% | 200%
-
-
-
-
+### Schadenfreude
+Deals melee cut damage to one target. Always hits. If target has an ailment, increases the user's Force.
 
 ### Falling Bloom
+Deals melee cut+almighty damage to one target. Low accuracy.
 
-High damage attack with no accuracy
+### Tagen Battou 
+Deals multiple instances of melee damage to random targets. Consumes a clone to deal quadruple damage; half if no clone.
 
-17 TP | 17 TP | 17 TP | 23 TP | 23 TP | 23 TP | 23 TP | 28 TP
+### Yaegasumi 
+Main Class only. At the start of the battle, there is a chance to consume half of the user's HP and TP to create a clone in an empty slot.
 
-Speed: 50%
+### Otori
+Increases an ally's chance of being targeted and evasion for a set number of turns.
 
-Damage:
+### Fuzake
+Deals melee stab damage to one target and, for that turn, increases the user's evasion and chance of being targeted.
 
-450% | 470% | 490% | 610% | 640% | 670% | 700% | 900%
+### Stormy Gale
+When the user dodges an attack, their chance to be targeted and defense increase. If the they fail to dodge an attack, the effects are reset.
 
+### Concealment
+Increases evasion based on the number of empty equipment slots.
 
+### Ninpo: Smoke
+For 3 turns, increases the user's evasion. 
 
-
-
-### Auto Clone
-
-Chance:
-
-10% | 20% | 30% | 40% | 50% | 60% | 70% | 80% | 90% | 100%
-
-
-
-
-
-### Shadowstrike
-
-When an attack is evaded, the user has a chance to cast Phantom Knives.
-
-Chance:
-
-25% | 30% | 35% | 42% | 47% | 52% | 57% | 65%
-
-
-
-
-
-### Reprisal
-
+### Rending Shatter 
 Deals melee cut damage to one target. Damage is increased depending on the number of evades the user has made since they last used this skill.
 
-TP:
+### Shadowstrike 
+When an attack is dodged, the user will counter-attack the source of the attack multiple times, restoring Force once. 
 
-12 | 12 | 12 | 18 | 18 | 18 | 18 | 24
+### Acrobatics
+When the user evades an attack, their TP is restored. 
 
-Damage Per Dodge:
+### Eye for an Eye
+If the user evaded an attack on the previous turn, increases chance of inflicting ailments
 
-170% | 180% | 190% | 200% | 210% | 220% | 230% | 240%
+### Goad
+Transfer some of your TP to one ally.
 
-Stacks:
+### Moonlight Omen 
+If Ninpo: Smoke is learned, there is a chance to automatically cast it at the start of battle. Cannot activate if another ally activated it first.
 
-3 | 3 | 3 | 4 | 4 | 4 | 4 | 5
-
-Max Damage:
-
-510% | 540% | 570% | 800% | 840% | 880% | 920% | 1200%
-
-
-
-
-
-
-
-
-
-
-
-
-
-Removed skills:
-
-Concealment, Bone Crusher, Smoke Powder, Status Atk Up, Beheading, Self Destruct, Ninpo Mastery
-
+### Keburi no Sue
+Melee attacks will hit for full damage and can always reach the enemy back row, even when the user is in the back. Occasionally gains more items when using Chop points.
 
 
 
@@ -2691,7 +2089,7 @@ Reduces damage done and taken to a row for one turn.
 
 ### Bloodfest
 
-When a party member is killed, attack all enemies with the users weapon.
+Once per battle, when the user is killed by an enemy attack, they will counterattack with ranged cut damage to all enemies.
 
 
 
