@@ -8,6 +8,8 @@
 
 [Highlander](https://github.com/Shiriow/EOXOA/wiki#Highlander)
 
+[Gunner](https://github.com/Shiriow/EOXOA/wiki#Gunner)
+
 [Ninja](https://github.com/Shiriow/EOXOA/wiki#Ninja)
 
 [Zodiac](https://github.com/Shiriow/EOXOA/wiki#Zodiac)
@@ -27,8 +29,6 @@
   * [Hero](https://github.com/Shiriow/EOXOA/wiki#Hero)
 
 * [Protector](https://github.com/Shiriow/EOXOA/wiki#Protector)
-
-* [Gunner](https://github.com/Shiriow/EOXOA/wiki#Gunner)
 
 * [Sovereign](https://github.com/Shiriow/EOXOA/wiki#Sovereign)
 
