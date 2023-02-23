@@ -1290,7 +1290,7 @@ Deals 3 instances of ranged stab damage to one target.
 
 
 ### Double Tap
-Gives Gunner attack skills a chance to activate Rapid Fire with reduced damage.\nRapid Fire does not trigger this skill.
+Gives Gunner attack skills a chance to activate Rapid Fire with reduced damage. Rapid Fire does not trigger this skill.
 
 
 
@@ -1305,7 +1305,7 @@ Deals multiple instances of ranged stab damage to random targets. Low accuracy. 
 
 
 ### Burst Shot 
-Deals ranged fire+ice+volt damage to one enemy. The user takes double damage until activation. \nCannot be used again for 3 turns.
+Deals ranged fire+ice+volt damage to one enemy. The user takes double damage until activation. Cannot be used again for 3 turns.
 
 
 
@@ -1315,7 +1315,7 @@ Deals ranged stab damage to all enemies.
 
 
 ### Buster Mortar
-On the start of the next turn, the user deals ranged stab damage to one enemy. \nDamage is increased depending on how close the user is to the target, 2x/1.5x/1x.
+On the start of the next turn, the user deals ranged stab damage to one enemy. Damage is increased depending on how close the user is to the target, 2x/1.5x/1x.
 
 
 
@@ -1335,7 +1335,7 @@ Deals ranged volt damage to one target. Always hits. Attempts to inflict head bi
 
 
 ### Sharpshooter
-At the end of the turn, deal ranged stab damage to all bound enemies.\n1.25x damage per bind
+At the end of the turn, deal ranged stab damage to all bound enemies. 1.25x damage per bind
 
 
 
@@ -3028,6 +3028,136 @@ Removed skills: HP Up, Status Atk Up, Devil's Fist, Fighting Spirit, Million Rus
 
 
 # Harbinger
+
+### Endless Miasma
+For 3 turns, Miasma Armor's and enemy debuff's duration will not decrease.
+
+
+
+### Miasma Torrent
+This turn, greatly reduces all enemies' attack, defense, evasion, action speed, and bind/ailment resistance.
+
+
+
+### Miasma Armor 
+Puts the user in the Miasma Armor state for 3 turns. Increases action speed when Miasma Armor is active. At the start of battle, has a chance to automatically put the user in the Miasma Armor state.
+
+
+
+### Endless Shroud
+When the user uses a debuff skill, there's a chance to cast Miasma Armor automatically.
+
+
+
+### Spirit Absorb
+When the user uses a debuff skill, restores HP to the user. This restoration can heal beyond maximum HP. Overhealed HP will disappear at the end of the turn.
+
+
+ 
+### Black Shroud
+During Miasma Armor, increases defense. Skills which remove Miasma Armor will instead reduce its duration by a set number of turns. If Miasma Armor's duration reaches 0 or less, it is removed.
+
+
+   
+### Atonement
+Requires Miasma Armor. Removes Miasma Armor to restore HP to all party members and attempt to remove their ailments.
+
+
+
+### Soul Transfer
+Requires Miasma Armor. Removes Miasma Armor to attempt to revive all party members.
+
+
+
+### Death's Asylum
+Provides a chance to nullify debuffs and ailments on the user as they are inflicted.
+
+
+
+### Spectral Seep
+Gives a chance to nullify physical attacks on party members in the opposite row as the user.
+
+
+ 
+### Soul Fixation
+Requires Miasma Armor. Removes Miasma Armor to attempt to nullify instant death, stun and debuffs against all party members, up to a set number of times.
+
+
+  
+### Judgment
+If Miasma Armor is active, the user has a chance to extend the de/buffs of an enemy by 1 turn every time they are attacked.
+
+
+  
+### Eroding Reap
+Deals melee cut damage to one row and decreases their defense for a set number of turns.
+
+
+
+### Stifling Reap
+Deals melee cut damage to one row and decreases their attack for a set number of turns.
+
+
+ 
+### Sluggish Reap
+Deals melee cut damage to one row and decreases their evasion and action speed for a set number of turns.
+
+
+
+### Masking Reap
+Deals melee cut damage to one row and decreases their accuracy for a set number of turns.
+
+
+
+### Ephemeral Reap
+Deals multiple instances of melee cut damage to one target. Number of hits increases based on the number of debuffs on the target.
+
+
+   
+### Reversal Decay
+Dispel an enemy's debuffs, and deal cut damage to all enemies. Attempts to inflict instant death. If the target is asleep, the damage and instant death chance doubles.
+
+
+
+### Harrowing Scythe
+Requires Miasma Armor. Removes Miasma Armor to deal melee cut damage to one enemy.  Extend the duration of buffs and debuffs that target has.
+
+
+  
+### Numbing Miasma
+If Miasma Armor is active, attempts to inflict paralysis to a row. Lowers the targets' Paralysis resistance and ailment recovery for 3 turns.
+
+
+
+### Venom Miasma
+If Miasma Armor is active, attempts to inflict poison to a row. Lowers the targets' Poison resistance and ailment recovery for 3 turns.
+
+
+ 
+### Blinding Miasma
+If Miasma Armor is active, attempts to inflict blind to a row. Lowers the targets' Blind resistance and ailment recovery for 3 turns. 
+
+
+
+### Madness Miasma
+If Miasma Armor is active, attempts to inflict panic to a row. Lowers the targets' Panic resistance and ailment recovery for a set amount of turns.
+
+
+
+### Frigid Reap
+Deals melee cut+ice damage to one row. Hits twice on enemies that have ailments.
+
+
+ 
+### Soul Rend
+Only effective on enemies with both an Ailment and Debuff applied. Removes one debuff and deals ranged cut damage to target enemy.
+
+
+
+### Take
+Occasionally gains more items when using Take points.
+
+
 
 
 
