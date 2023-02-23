@@ -1274,101 +1274,137 @@ Spear Assist, Spear Reversal, Legion Thrust, Draining Burst, HP Up, Phys Def Up,
 
 # Gunner
 
-### Pop Flare
-
-Turns:
-
-3 | 3 | 3 | 3 | 3 | 3
-
-3 | 3 | 3 | 4 | 4 | 5 
+### Action Boost
+For 3 turns, all gun skills will activate twice. The second activation will have reduced power, but no TP cost.
 
 
 
-### Auto Flare
-
-Chance:
-
-15% | 20% | 25% | 30% | 35% | 50%
-
-25% | 30% | 40% | 53% | 67% | 100%
+### Supreme Bolt
+Deals ranged stab damage to one target. Attempts to stun the target with a high chance of success.
 
 
 
-### Penetrator
-
-Chance
-
-18% | 23% | 28% |   33% |   38% |   43% |   48% |   66%
-
-25% | 50% | 75% | 100% | 100% | 100% | 100% | 100% 
-
-Damage
-
-100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% 
-
-60%   |   60% |   60% |   60% |   70% |   80% |   90% | 120%
+### Rapid Fire
+Deals 3 instances of ranged stab damage to one target. 
 
 
 
- -Leading Shot
-
-Turns:
-
-3 | 3 | 3 | 3 | 3 | 3
-
-3 | 3 | 3 | 4 | 4 | 5 
+### Double Tap
+Gives Gunner attack skills a chance to activate Rapid Fire with reduced damage.\nRapid Fire does not trigger this skill.
 
 
 
-### Charged Shot (Temp)
-
-Now Clean Shot, 2x damage on bound enemies
-
-500% | 515% | 530% | 545% | 605% | 625% | 645% | 665% | 685% | 820%
-
-240% | 250% | 260% | 270% | 290% | 300% | 310% | 320% | 330% | 350%
-
-150% Damage taken until use
-
-
-
-### Elemental Charged Shots
-
-18 TP | 18 TP | 30 TP
-
-24 TP | 32 TP | 40 TP
-
-Can't be used again next turn
+### Grapeshot Blast
+Deals ranged stab damage to one target with splash damage, reduces their evasion for 3 turns.
 
 
 
 ### Ricochet
-
-Damage:
-
-134% | 140% | 146% | 152% | 152% | 159% | 166% | 173% | 180% | 180%
-
-  75% |   78% |   81% |   85% |   85% |   87% |   90% |   93% | 100% | 100%
+Deals multiple instances of ranged stab damage to random targets. Low accuracy. Higher level increases the number of attacks.
 
 
 
+### Burst Shot 
+Deals ranged fire+ice+volt damage to one enemy. The user takes double damage until activation. \nCannot be used again for 3 turns.
 
+
+
+### Fatal Barrage
+Deals ranged stab damage to all enemies.
+
+
+
+### Buster Mortar
+On the start of the next turn, the user deals ranged stab damage to one enemy. \nDamage is increased depending on how close the user is to the target, 2x/1.5x/1x.
+
+
+
+### Chill Snipe 
+Deals ranged ice damage to one target. Always hits. Attempts to inflict leg bind.
+
+
+
+### Heat Snipe 
+Deals ranged fire damage to one target. Always hits. Attempts to inflict arm bind.
+
+
+
+### Static Snipe 
+Deals ranged volt damage to one target. Always hits. Attempts to inflict head bind.
+
+
+
+### Sharpshooter
+At the end of the turn, deal ranged stab damage to all bound enemies.\n1.25x damage per bind
+
+
+
+### Vile Blast
+Deals ranged stab damage to one target. Reduces elemental attack for 3 turns. 
+
+
+
+### Sixth Sense
+At the start of battle, there is a chance to cast a buff on all party members that increases accuracy for 5 turns.
+
+
+
+### Leg Graze
+When the user attacks with a gun skill, attempts to inflict leg bind.
+
+
+
+### Penetrator
+When attacking a single target, there is a chance that line-piercing effects will be added. Does not activate for skills with multiple instances of damage.
+
+
+
+### Silent Scope
+Each Gunner support skill used increases the damage of Gunner skills until the user's death.
+
+
+
+### Medic Bullet
+Restores HP and removes ailments from one ally.
 
 
 
 ### Act Quick
-
-TP Cost:
-
-x0.9 | x0.6   | x0.45 | x0.25
-
-x0.9 | x0.75 | x0.65 | x0.5
+Until the end of the next turn, reduces TP usage and increases action speed.
 
 
 
-### Binds
+### Cover Fire
+Restores HP to the front row and decreases damage taken to the back row this turn
 
-Decreased Ailment Chance by 5%
+
+
+### Shell Shock
+For one turn, reduces attack, defense, accuracy and evasion for enemies in the back row, and attempts to inflict stun on them.
+
+
+
+### Smoke Round 
+For a set number of turns, increases evasion for all allies.
+
+
+
+### Deadly Aim
+When attacking before any enemies act, increases damage and accuracy.
+
+
+
+### Bullet Symphony
+Quickly deal ranged stab damage to one target and increase evasion this turn. Disables skills next turn.
+
+
+
+### Mine
+Occasionally gains more items when using Mine points.
+
+
+
+
 
 
 
