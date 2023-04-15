@@ -1,28 +1,4 @@
-[Medic](https://github.com/Shiriow/EOXOA/wiki#Medic)
 
-[Survivalist](https://github.com/Shiriow/EOXOA/wiki#Survivalist)
-
-[Ronin](https://github.com/Shiriow/EOXOA/wiki#Ronin)
-
-[War Magus](https://github.com/Shiriow/EOXOA/wiki#War-Magus)
-
-[Highlander](https://github.com/Shiriow/EOXOA/wiki#Highlander)
-
-[Gunner](https://github.com/Shiriow/EOXOA/wiki#Gunner)
-
-[Ninja](https://github.com/Shiriow/EOXOA/wiki#Ninja)
-
-[Zodiac](https://github.com/Shiriow/EOXOA/wiki#Zodiac)
-
-[Shogun](https://github.com/Shiriow/EOXOA/wiki#Shogun)
-
-[Nightseeker](https://github.com/Shiriow/EOXOA/wiki#Nightseeker)
-
-[Imperial](https://github.com/Shiriow/EOXOA/wiki#Imperial)
-
-[Pugilist](https://github.com/Shiriow/EOXOA/wiki#Pugilist)
-
-[Harbinger](https://github.com/Shiriow/EOXOA/wiki#Harbinger)
 <details open>
 <summary>Non-overhauled classes</summary>
 
