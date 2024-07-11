@@ -2,9 +2,7 @@
 <details open>
 <summary>Non-overhauled classes</summary>
 
-  * [Hero](https://github.com/Shiriow/EOXOA/wiki#Hero)
-
-* [Protector](https://github.com/Shiriow/EOXOA/wiki#Protector)
+* [Hero](https://github.com/Shiriow/EOXOA/wiki#Hero)
 
 * [Sovereign](https://github.com/Shiriow/EOXOA/wiki#Sovereign)
 
